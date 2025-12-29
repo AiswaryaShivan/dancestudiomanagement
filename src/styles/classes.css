@@ -1,0 +1,279 @@
+.classes{
+      min-height: 60vh;
+  background: 
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("../assets/classes-1.jpg") center / cover no-repeat;
+      display: flex;
+  align-items: flex-start;     
+  justify-content: flex-start;
+
+  padding: 80px;
+}
+.classes-title {
+  font-size: 96px;
+  font-weight: 100;
+  color: #fff;
+  letter-spacing: -0.03em;
+}
+
+.classes-booking {
+  background: #000;
+  color: #fff;
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  column-gap: 80px;
+}
+
+
+.classes-left h1 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.2;
+  padding: 60px;
+}
+
+
+.classes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  
+}
+.classes-grid .class-card:last-child {
+  grid-column: 1 / -1;
+}
+
+.class-card {
+  background: #fff;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.class-image {
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 64px;
+  font-weight: 300;
+  color: white;
+}
+
+
+.c1 {  background: 
+    linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+    url("../assets/classes.jpg") center / cover no-repeat; }
+.c2 {  background: 
+    linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+    url("../assets/flow.jpg") center / cover no-repeat; }
+.c4 {  background: 
+    linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+    url("../assets/classes-1.jpg") center / cover no-repeat; }
+.d5 {  background: 
+    linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+    url("../assets/vision.jpg") center / cover no-repeat; }
+.b2 {  min-height:500px; 
+    background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+    url("../assets/b2.jpg") center / cover no-repeat; }
+
+
+.class-content {
+  padding: 24px;
+}
+
+.class-content h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.class-content p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+
+.class-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #ddd;
+  padding-top: 12px;
+}
+
+.class-footer span {
+  font-size: 13px;
+  color: #2b46ff;
+}
+
+.class-footer button {
+  background: none;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+
+
+.promise {
+  display: grid;
+  grid-template-columns: 1fr 2.36fr;
+  min-height: 90vh;
+}
+
+
+.promise-left {
+  background: #000;
+  color: #fff;
+  padding: 80px;
+}
+
+.promise-left h2 {
+  font-size: 28px;
+  font-weight: 500;
+}
+
+
+.promise-right {
+  display: grid;
+  grid-template-rows: 1fr 2fr;
+  margin-right: -41px;
+}
+
+
+.promise-text {
+  background: #2b46ff;
+  color: #fff;
+  padding: 60px;
+  font-size: 28px;
+  line-height: 1.3;
+  font-weight: 500;
+}
+
+
+.promise-image {
+  min-height: 50vh;
+  background: url("../assets/promise.jpg") center / cover no-repeat;
+}
+.classes-title {
+  font-size: 96px;
+  font-weight: 100;
+  color: #fff;
+  letter-spacing: -0.03em;
+}
+
+@media (max-width: 768px) {
+
+
+  .classes {
+    padding: 60px 40px;
+    min-height: 50vh;
+  }
+
+  .classes-title {
+    font-size: 64px;
+  }
+
+ 
+  .classes-booking {
+    grid-template-columns: 1fr;
+    column-gap: 0;
+  }
+
+  .classes-left h1 {
+    padding: 40px;
+    font-size: 18px;
+  }
+
+  .classes-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .class-image {
+    height: 200px;
+  }
+
+
+  .promise {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .promise-left {
+    padding: 60px 40px;
+  }
+
+  .promise-right {
+    margin-right: 0;
+  }
+
+  .promise-text {
+    padding: 40px;
+    font-size: 22px;
+  }
+}
+@media (max-width: 576px) {
+
+
+  .classes {
+    padding: 40px 20px;
+    min-height: 40vh;
+  }
+
+  .classes-title {
+    font-size: 42px;
+  }
+
+
+  .classes-left h1 {
+    padding: 24px 20px;
+    font-size: 16px;
+  }
+
+  .classes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .classes-grid .class-card:last-child {
+    grid-column: auto;
+  }
+
+  .class-image {
+    height: 180px;
+  }
+
+  .class-content {
+    padding: 20px;
+  }
+
+  .class-content h3 {
+    font-size: 18px;
+  }
+
+  .class-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+
+  .promise-left {
+    padding: 40px 20px;
+  }
+
+  .promise-left h2 {
+    font-size: 22px;
+  }
+
+  .promise-text {
+    padding: 30px 20px;
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  .promise-image {
+    min-height: 40vh;
+  }
+}

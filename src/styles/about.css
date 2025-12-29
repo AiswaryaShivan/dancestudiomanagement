@@ -1,0 +1,307 @@
+.about {
+  min-height: 60vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("../assets/about.jpg") center / cover no-repeat;
+
+  display: flex;
+  align-items: flex-start;     
+  justify-content: flex-start;
+
+  padding: 80px;
+}
+
+
+.about-title {
+  font-size: 96px;
+  font-weight: 100;
+  color: #fff;
+  letter-spacing: -0.03em;
+}
+
+
+
+.founders-1 {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+ 
+}
+
+
+.founders-left {
+  background: #000;
+  color: #fff;
+  padding: 80px;
+}
+
+.founders-left h2 {
+  font-size: 28px;
+  font-weight: 500;
+}
+
+
+.founders-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+
+.founder-card {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.founder-image {
+  height: 65%;
+  background-size: cover;
+  background-position: center;
+}
+
+
+.founder-image.sophia {
+  min-height: 50vh; 
+  
+  
+ 
+
+  background-image:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("../assets/founders-1.jpg");
+
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center 15%;
+}
+
+.founder-image.alisa {
+   min-height: 50vh; 
+  
+  
+ 
+
+  background-image:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("../assets/founders-2.jpg");
+
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center 15%;
+}
+
+
+.founder-info {
+  padding: 24px;
+  color: #000;
+}
+
+.founder-info h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.founder-info p {
+  font-size: 14px;
+}
+
+
+.founder-info.pink {
+  background: #cc00ff;
+  color: #000;
+}
+
+.founder-info.mint {
+  background: #dfffff;
+  color: #000;
+}
+
+.instructors {
+  background: #000;
+  color: #fff;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+}
+
+
+.instructors-left {
+  padding: 80px;
+}
+
+.instructors-left h2 {
+  font-size: 28px;
+  font-weight: 500;
+}
+
+
+.instructors-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.instructor-card {
+  padding: 32px;
+  border-bottom: 1px solid #333;
+}
+
+.instructor-card:nth-child(odd) {
+  border-right: 1px solid #333;
+}
+
+.instructor-card h3 {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.instructor-card span {
+  font-size: 14px;
+  color: #cc00ff;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.instructor-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #bbb;
+}
+
+
+.instructors-bottom {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+}
+
+.space-image {
+  min-height: 560px;
+  background: url("../assets/space.png") center / cover no-repeat;
+}
+
+.space-text {
+  padding: 40px;
+}
+
+.space-text h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.space-text p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.space-text span {
+  color: #cc00ff;
+}
+@media (max-width: 768px) {
+
+
+  .about {
+    padding: 60px 40px;
+    min-height: 50vh;
+  }
+
+  .about-title {
+    font-size: 64px;
+  }
+
+
+  .founders-1 {
+    grid-template-columns: 1fr;
+  }
+
+  .founders-left {
+    padding: 60px 40px;
+  }
+
+  .founders-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+
+  .instructors {
+    grid-template-columns: 1fr;
+  }
+
+  .instructors-left {
+    padding: 60px 40px;
+  }
+
+  .instructors-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+
+  .instructors-bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .space-image {
+    min-height: 420px;
+  }
+
+  .space-text {
+    padding: 40px;
+  }
+}
+@media (max-width: 576px) {
+
+
+  .about {
+    padding: 40px 20px;
+    min-height: 40vh;
+  }
+
+  .about-title {
+    font-size: 42px;
+  }
+
+
+  .founders-left {
+    padding: 40px 20px;
+  }
+
+  .founders-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .founder-image {
+    min-height: 40vh;
+  }
+
+  
+  .instructors-left {
+    padding: 40px 20px;
+  }
+
+  .instructors-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .instructor-card {
+    padding: 24px 20px;
+  }
+
+  .instructor-card:nth-child(odd) {
+    border-right: none;
+  }
+
+
+  .space-image {
+    min-height: 300px;
+  }
+
+  .space-text {
+    padding: 30px 20px;
+  }
+
+  .space-text h3 {
+    font-size: 16px;
+  }
+
+  .space-text p {
+    font-size: 14px;
+  }
+}

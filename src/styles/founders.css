@@ -1,0 +1,135 @@
+.founders {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.founders .quote {
+  padding: 120px 80px;
+}
+
+.founders h2 {
+  font-size: 42px;
+  margin-bottom: 350px;
+}
+
+.founders p {
+  font-size: 18px;
+  max-width: 360px;
+  line-height: 1.6;
+}
+
+.one {
+      min-height: 50vh;
+    background: black url("../assets/founders-1.jpg") center / cover no-repeat;
+ 
+}
+.two {
+       min-height: 50vh; 
+  background-image:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("../assets/founders-2.jpg");
+
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center 15%;
+
+}
+
+.founder-images {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+}
+
+
+.founder-card {
+  position: relative;
+  min-height: 50vh;
+}
+
+
+.founder-label {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+
+  padding: 20px 24px;
+
+  color: #000;
+}
+
+.founder-label h3 {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.founder-label span {
+  font-size: 14px;
+}
+
+.founder-label.pink {
+  background: #cc00ff;
+}
+
+.founder-label.blue {
+  background: #2b46ff;
+  color: #000;
+}
+@media (max-width: 768px) {
+  .founders {
+    grid-template-columns: 1fr;
+  }
+
+  .founders .quote {
+    padding: 80px 40px;
+  }
+
+  .founders h2 {
+    font-size: 36px;
+    margin-bottom: 120px;
+  }
+
+  .founder-images {
+    grid-template-rows: 1fr 1fr;
+  }
+
+  .founder-card {
+    min-height: 45vh;
+  }
+}
+@media (max-width: 576px) {
+  .founders {
+    grid-template-columns: 1fr;
+  }
+
+  .founders .quote {
+    padding: 40px 20px;
+  }
+
+  .founders h2 {
+    font-size: 28px;
+    margin-bottom: 40px;
+  }
+
+  .founders p {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .founder-images {
+    grid-template-rows: 1fr;
+  }
+
+  .founder-card {
+    min-height: 40vh;
+  }
+
+  .founder-label h3 {
+    font-size: 18px;
+  }
+
+  .founder-label span {
+    font-size: 13px;
+  }
+}
